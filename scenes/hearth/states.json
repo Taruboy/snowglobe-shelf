@@ -1,0 +1,57 @@
+[
+ {
+  "id": "tree",
+  "title_hint": "Tree lights",
+  "kind": "toggle",
+  "box": [
+   324,
+   28,
+   102,
+   176
+  ]
+ },
+ {
+  "id": "lamp",
+  "title_hint": "Reading lamp",
+  "kind": "toggle",
+  "box": [
+   103,
+   87,
+   32,
+   27
+  ]
+ },
+ {
+  "id": "cat",
+  "title_hint": "Sleeping cat",
+  "kind": "moment",
+  "box": [
+   205,
+   208,
+   58,
+   30
+  ]
+ },
+ {
+  "id": "cuckoo",
+  "title_hint": "Cuckoo clock",
+  "kind": "moment",
+  "box": [
+   220,
+   29,
+   42,
+   64
+  ]
+ },
+ {
+  "id": "visitor",
+  "title_hint": "Snowy window",
+  "kind": "moment",
+  "box": [
+   36,
+   44,
+   64,
+   94
+  ]
+ }
+]

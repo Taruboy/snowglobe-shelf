@@ -1,0 +1,57 @@
+[
+ {
+  "id": "strings",
+  "title_hint": "String lights",
+  "kind": "toggle",
+  "box": [
+   292,
+   56,
+   128,
+   34
+  ]
+ },
+ {
+  "id": "icelanterns",
+  "title_hint": "Ice lanterns",
+  "kind": "toggle",
+  "box": [
+   8,
+   192,
+   96,
+   70
+  ]
+ },
+ {
+  "id": "spin",
+  "title_hint": "Lone skater",
+  "kind": "moment",
+  "box": [
+   222,
+   164,
+   36,
+   42
+  ]
+ },
+ {
+  "id": "fish",
+  "title_hint": "Window in the ice",
+  "kind": "moment",
+  "box": [
+   257,
+   221,
+   82,
+   36
+  ]
+ },
+ {
+  "id": "snowman",
+  "title_hint": "Snowman",
+  "kind": "moment",
+  "box": [
+   393,
+   133,
+   38,
+   57
+  ]
+ }
+]

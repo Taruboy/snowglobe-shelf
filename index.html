@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0d1030">
+<meta name="description" content="눈 오는 밤 창가에 놓인 스노우볼 네 개. 흔들고, 들여다보고, 안에서 불을 켜 보세요.">
+<title>스노우볼 선반</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><circle cx='8' cy='7' r='6' fill='%23a9c4ff'/><path d='M3 9h10l-2 4H5z' fill='%23fff'/><path d='M3 13h10v2H3z' fill='%23a5603a'/></svg>">
+  <script type="module" crossorigin src="./assets/index-Dl-iSbCw.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DJU-8k_K.css">
+</head>
+<body>
+<canvas id="stage" aria-hidden="true"></canvas>
+<main id="shelf-ui">
+  <header>
+    <h1>스노우볼 선반</h1>
+    <p id="days"></p>
+  </header>
+  <nav id="globes" aria-label="스노우볼"></nav>
+  <p id="hint">스노우볼을 잡고 흔들거나, 눌러서 들어가 보세요</p>
+</main>
+<section id="world-ui" aria-live="polite" hidden>
+  <div id="spots"></div>
+  <button id="back" type="button">선반으로</button>
+  <div id="caption">
+    <h2 id="w-title"></h2>
+    <p id="w-line"></p>
+    <p id="stars" role="img"></p>
+  </div>
+  <div id="travel">
+    <button id="prev" type="button">이전</button>
+    <button id="shake" type="button">흔들기</button>
+    <button id="next" type="button">다음</button>
+  </div>
+</section>
+<button id="sound" type="button" aria-pressed="false">소리 켜기</button>
+<p id="fail" hidden>이 브라우저에서는 3D 화면을 열 수 없어요. 브라우저의 하드웨어 가속을 켠 뒤 다시 열어 주세요.</p>
+</body>
+</html>

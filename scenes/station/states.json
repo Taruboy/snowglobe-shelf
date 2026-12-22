@@ -1,0 +1,57 @@
+[
+ {
+  "id": "waitingroom",
+  "title_hint": "Waiting room",
+  "kind": "toggle",
+  "box": [
+   38,
+   128,
+   52,
+   54
+  ]
+ },
+ {
+  "id": "signal",
+  "title_hint": "Signal",
+  "kind": "toggle",
+  "box": [
+   374,
+   16,
+   40,
+   44
+  ]
+ },
+ {
+  "id": "whistle",
+  "title_hint": "Steam whistle",
+  "kind": "moment",
+  "box": [
+   242,
+   74,
+   34,
+   32
+  ]
+ },
+ {
+  "id": "present",
+  "title_hint": "Christmas present",
+  "kind": "moment",
+  "box": [
+   134,
+   180,
+   34,
+   46
+  ]
+ },
+ {
+  "id": "traveller",
+  "title_hint": "Carriage door",
+  "kind": "moment",
+  "box": [
+   396,
+   116,
+   30,
+   76
+  ]
+ }
+]

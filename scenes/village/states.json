@@ -1,0 +1,57 @@
+[
+ {
+  "id": "star",
+  "title_hint": "Christmas tree",
+  "kind": "toggle",
+  "box": [
+   214,
+   48,
+   54,
+   100
+  ]
+ },
+ {
+  "id": "hilltop",
+  "title_hint": "Hamlet on the hill",
+  "kind": "toggle",
+  "box": [
+   170,
+   54,
+   34,
+   28
+  ]
+ },
+ {
+  "id": "juggle",
+  "title_hint": "Elf at the sled",
+  "kind": "moment",
+  "box": [
+   217,
+   172,
+   28,
+   34
+  ]
+ },
+ {
+  "id": "drummer",
+  "title_hint": "Workshop window",
+  "kind": "moment",
+  "box": [
+   322,
+   116,
+   33,
+   27
+  ]
+ },
+ {
+  "id": "moon",
+  "title_hint": "Moon",
+  "kind": "moment",
+  "box": [
+   393,
+   14,
+   32,
+   32
+  ]
+ }
+]
